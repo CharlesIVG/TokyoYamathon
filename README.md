@@ -1,2 +1,2 @@
 # TokyoYamathon
-for Tokyo Yamathon Fonts
+for Tokyo Yamathon projects 
